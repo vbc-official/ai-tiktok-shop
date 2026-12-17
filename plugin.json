@@ -1,6 +1,6 @@
 {
   "name": "ai-tiktok-shop",
-  "displayName": "AI TikTok Shop - Viết kịch bản bán hàng và livestream",
+  "displayName": "AI TikTok Shop - Write TikTok Shop sales and livestream scripts | Viết kịch bản bán hàng và livestream",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-tiktok-shop",
   "homepage": "https://github.com/vbc-official/ai-tiktok-shop",
-  "description": "Viết kịch bản bán hàng và livestream. Dành cho Người bán trên TikTok.",
+  "description": "Write TikTok Shop sales and livestream scripts. Viết kịch bản bán hàng và livestream. Target: TikTok Sellers / Người bán trên TikTok.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng cần viết kịch bản video ngắn 30-45 giây gắn giỏ hàng góc trái để chạy chuyển đổi tự nhiên hoặc chạy quảng cáo GMV Max",

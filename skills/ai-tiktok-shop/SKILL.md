@@ -14,6 +14,8 @@ metadata:
 
 # AI TikTok Shop - Kịch Bản Video Ngắn & Livestream Chốt Đơn
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Xây dựng kịch bản quay video gắn giỏ hàng (Shoppable Video) và khung chương trình Livestream (Run-of-Show) cho nhà bán hàng, KOC/Affiliate trên TikTok Shop, đảm bảo nhịp độ nhanh, đánh trúng tâm lý mua hàng cảm xúc và tránh bị bóp tương tác hoặc khóa phiên live vì vi phạm chính sách.
 
 ## Khi nào kích hoạt (When to Use)
