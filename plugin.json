@@ -1,6 +1,6 @@
 {
   "name": "ai-tiktok-shop",
-  "displayName": "AI TikTok Shop (AI-23) — Viết kịch bản bán hàng và livestream",
+  "displayName": "AI TikTok Shop - Viết kịch bản bán hàng và livestream",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -11,8 +11,8 @@
   "description": "Viết kịch bản bán hàng và livestream. Dành cho Người bán trên TikTok.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
-    "Người dùng cần viết kịch bản video ngắn 30–45 giây gắn giỏ hàng góc trái để chạy chuyển đổi tự nhiên hoặc chạy quảng cáo GMV Max",
-    "Người dùng cần lên lịch trình phiên Livestream (1–3 tiếng) gồm khung giờ vàng, mini-game giữ chân, thứ tự tung deal mồi/flash deal và lời thoại chốt đơn liên tục",
+    "Người dùng cần viết kịch bản video ngắn 30-45 giây gắn giỏ hàng góc trái để chạy chuyển đổi tự nhiên hoặc chạy quảng cáo GMV Max",
+    "Người dùng cần lên lịch trình phiên Livestream (1-3 tiếng) gồm khung giờ vàng, mini-game giữ chân, thứ tự tung deal mồi/flash deal và lời thoại chốt đơn liên tục",
     "Người dùng muốn rà soát (audit) và viết lại lời thoại cũ đang bị TikTok cảnh báo lỗi từ cấm, cam kết quá đà hoặc dính lỗi điều hướng nền tảng khác"
   ]
 }
