@@ -1,15 +1,7 @@
 ---
 name: ai-tiktok-shop
-description: Viết kịch bản video ngắn bán hàng (30-45s) và kịch bản vận hành Livestream (Run-of-Show) trên TikTok Shop tối ưu tỷ lệ giữ chân, chốt đơn giỏ hàng vàng và tuân thủ nghiêm ngặt chính sách từ cấm của TikTok.
-metadata:
-  code: AI-23
-  title: "AI TikTok Shop"
-  group: "Việt Nam"
-  priority: 9
-  target_users: "Người bán trên TikTok"
-  score: null
-  menu_categories: ["Trending", "E-commerce", "Video & Audio", "Made for Vietnam"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI TikTok Shop: Viết kịch bản video ngắn bán hàng (30-45s) và kịch bản vận hành Livestream (Run-of-Show) trên TikTok Shop tối ưu tỷ lệ giữ chân, chốt đơn giỏ hàng vàng và tuân thủ nghiêm ngặt chính sách từ cấm của TikTok.
 ---
 
 # AI TikTok Shop - Kịch Bản Video Ngắn & Livestream Chốt Đơn
