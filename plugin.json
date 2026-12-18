@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-tiktok-shop",
   "homepage": "https://github.com/vbc-official",
-  "description": "Write TikTok Shop sales and livestream scripts. Viết kịch bản bán hàng và livestream. Target: TikTok Sellers / Người bán trên TikTok.",
+  "description": "Write TikTok Shop sales and livestream scripts | Viết kịch bản bán hàng và livestream",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Người dùng cần viết kịch bản video ngắn 30-45 giây gắn giỏ hàng góc trái để chạy chuyển đổi tự nhiên hoặc chạy quảng cáo GMV Max",

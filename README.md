@@ -56,6 +56,14 @@ Copy `skills/ai-tiktok-shop/` into `~/.gemini/config/skills/`, `~/.claude/skills
 - *"Người dùng cần lên lịch trình phiên Livestream (1-3 tiếng) gồm khung giờ vàng, mini-game giữ chân, thứ tự tung deal mồi/flash deal và lời thoại chốt đơn liên tục"*
 - *"Người dùng muốn rà soát (audit) và viết lại lời thoại cũ đang bị TikTok cảnh báo lỗi từ cấm, cam kết quá đà hoặc dính lỗi điều hướng nền tảng khác"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Write TikTok Shop sales and livestream scripts
+- **Target Audience:** TikTok Sellers
+- **Operating Manual:** See [skills/ai-tiktok-shop/SKILL.md](./skills/ai-tiktok-shop/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-tiktok-shop to write TikTok Shop sales and livestream scripts."*
+
 ---
 
 ## License / Giấy phép

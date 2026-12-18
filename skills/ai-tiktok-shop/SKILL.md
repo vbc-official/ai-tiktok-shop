@@ -1,7 +1,7 @@
 ---
 name: ai-tiktok-shop
 description: >-
-  Use when applying AI TikTok Shop: Viết kịch bản video ngắn bán hàng (30-45s) và kịch bản vận hành Livestream (Run-of-Show) trên TikTok Shop tối ưu tỷ lệ giữ chân, chốt đơn giỏ hàng vàng và tuân thủ nghiêm ngặt chính sách từ cấm của TikTok.
+  Use when you need to write TikTok Shop sales and livestream scripts | Kích hoạt khi cần viết kịch bản bán hàng và livestream.
 ---
 
 # AI TikTok Shop - Kịch Bản Video Ngắn & Livestream Chốt Đơn
